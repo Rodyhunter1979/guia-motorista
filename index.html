@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lactalis do Brasil — Guia para Motoristas Visitantes</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #F2F7FB;
+      color: #162B3D;
+      line-height: 1.5;
+      padding: 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border-radius: 12px;
+      border-top: 8px solid #004F84;
+      box-shadow: 0 4px 16px rgba(0, 79, 132, 0.10);
+      overflow: hidden;
+    }
+    header {
+      background: #004F84;
+      color: #FFFFFF;
+      padding: 22px 24px;
+      text-align: center;
+      border-bottom: 5px solid #47C8F1;
+    }
+    .logo-wrap {
+      margin-bottom: 12px;
+    }
+    header h1 {
+      font-size: 1.35rem;
+      margin-bottom: 4px;
+      letter-spacing: 0.3px;
+    }
+    header p {
+      font-size: 0.9rem;
+      color: #DDF4FC;
+    }
+    .lang-bar {
+      background: #E8F4FA;
+      padding: 12px 16px;
+      text-align: center;
+      border-bottom: 1px solid #C5E2F2;
+    }
+    .lang-btn {
+      background: #FFFFFF;
+      color: #004F84;
+      border: 2px solid #004F84;
+      border-radius: 20px;
+      padding: 7px 14px;
+      margin: 4px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #004F84;
+      color: #FFFFFF;
+    }
+    main {
+      padding: 22px 24px;
+    }
+    .lang-section {
+      margin-bottom: 26px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid #E3EFF7;
+    }
+    .lang-section:last-of-type {
+      border-bottom: none;
+    }
+    .lang-section h2 {
+      color: #004F84;
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+      padding-left: 10px;
+      border-left: 5px solid #47C8F1;
+    }
+    .intro {
+      margin-bottom: 14px;
+      font-size: 0.96rem;
+    }
+    h3 {
+      color: #004F84;
+      font-size: 1.02rem;
+      margin-top: 14px;
+      margin-bottom: 6px;
+      background: #F0F8FC;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 8px;
+    }
+    li {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+    .qr-box {
+      background: #F0F8FC;
+      border: 2px dashed #47C8F1;
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+      margin-top: 10px;
+    }
+    .qr-box h3 {
+      background: transparent;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .qr-caption {
+      font-size: 0.85rem;
+      color: #35526B;
+      margin-top: 8px;
+    }
+    .hidden {
+      display: none;
+    }
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      .container { box-shadow: none; border-radius: 0; }
+      .lang-bar { display: none; }
+      .lang-section { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-wrap">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 92" width="280" height="72" role="img" aria-label="Lactalis do Brasil">
+  <rect x="0" y="0" width="360" height="92" rx="10" fill="#FFFFFF"/>
+  <path d="M18 68 C48 22, 108 12, 168 24 C116 24, 66 36, 30 74 Z" fill="#47C8F1"/>
+  <path d="M26 76 C68 38, 134 26, 205 34 C140 36, 82 50, 42 82 Z" fill="#004F84"/>
+  <text x="64" y="54" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" letter-spacing="3.5" fill="#004F84">LACTALIS</text>
+  <rect x="64" y="61" width="248" height="2.5" fill="#47C8F1"/>
+  <text x="66" y="79" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" letter-spacing="4.8" fill="#004F84">DO BRASIL</text>
+</svg>
+      </div>
+      <h1>Guia de Boas-Vindas, Segurança e Higiene para Motoristas</h1>
+      <p>Driver Welcome, Safety &amp; Hygiene Guide | Guía de Bienvenida, Seguridad e Higiene para Conductores</p>
+    </header>
+
+    <nav class="lang-bar" aria-label="Idioma / Language / Idioma">
+      <button type="button" class="lang-btn active" onclick="showLang('all', this)">Todos (PT / EN / ES)</button>
+      <button type="button" class="lang-btn" onclick="showLang('pt', this)">Português</button>
+      <button type="button" class="lang-btn" onclick="showLang('en', this)">English</button>
+      <button type="button" class="lang-btn" onclick="showLang('es', this)">Español</button>
+    </nav>
+
+    <main>
+      <section id="sec-pt" class="lang-section">
+        <h2>Português — Instruções para Motoristas Visitantes</h2>
+        <p class="intro">Bem-vindo ao nosso Centro de Distribuição. Para proteger você, nossa equipe e a carga, siga todas as regras abaixo durante sua permanência no pátio e nas docas.</p>
+
+        <h3>1. Circulação e Segurança no Pátio</h3>
+        <ul>
+          <li><strong>Limite de velocidade.</strong> Respeite o limite máximo de <strong>20 km/h</strong> nas dependências da unidade.</li>
+          <li><strong>Uso de celular.</strong> Não use o celular enquanto dirige ou caminha nas áreas de manobra.</li>
+          <li><strong>Pedestres.</strong> Caminhe apenas pelas faixas e passarelas sinalizadas. Dê sempre preferência a pedestres e empilhadeiras.</li>
+          <li><strong>Estacionamento e doca.</strong> Ao encostar na doca, desligue o motor, acione o freio estacionário, coloque os calços nas rodas e entregue a chave no ponto indicado pela operação.</li>
+          <li><strong>Permanência segura.</strong> Aguarde a carga ou descarga apenas na área de espera para motoristas. Não permaneça entre o caminhão e a doca nem dentro da área de operação de empilhadeiras.</li>
+        </ul>
+
+        <h3>2. Equipamentos de Proteção Individual (EPIs)</h3>
+        <ul>
+          <li><strong>Uso de EPIs para acessar antecâmara.</strong> Utilize touca, casaco e calça térmicos e botas de proteção individual.</li>
+          <li><strong>Vestimenta adequada.</strong> Não circule de chinelo, sandália, bermuda ou sem camisa.</li>
+          <li><strong>EPIs adicionais.</strong> Use capacete, óculos ou protetor auricular sempre que a sinalização do setor exigir.</li>
+        </ul>
+
+        <h3>3. Higiene e Boas Práticas</h3>
+        <ul>
+          <li><strong>Higienização das mãos.</strong> Lave as mãos com água e sabão (ou use álcool em gel) antes de acessar áreas de carga e após usar os sanitários.</li>
+          <li><strong>Alimentação e bebidas.</strong> Consuma alimentos e bebidas apenas na copa ou área designada. Não coma dentro do baú ou próximo aos paletes.</li>
+          <li><strong>Fumo e substâncias.</strong> É proibido fumar, usar cigarros eletrônicos ou portar bebidas alcoólicas e substâncias ilícitas nas dependências da unidade.</li>
+          <li><strong>Descarte de lixo.</strong> Jogue resíduos apenas nas lixeiras corretas. Não descarte lixo, óleo ou água servida no pátio.</li>
+          <li><strong>Condições do veículo.</strong> Mantenha o baú ou carroceria limpos, secos, sem odores fortes e livres de pragas ou vazamentos antes da inspeção. O veículo deve se apresentar com o baú na temperatura ideal para o transporte: veículo refrigerado (baú) de <strong>0 °C a +5 °C</strong> e veículo congelado (baú) de <strong>0 °C a -15 °C</strong>.</li>
+        </ul>
+
+        <h3>4. Emergências e Contatos</h3>
+        <ul>
+          <li><strong>Portaria:</strong> (51) 3376-8392</li>
+          <li><strong>Bombeiros:</strong> 193</li>
+          <li><strong>SAMU (Ambulância):</strong> 192</li>
+          <li><strong>Brigada Militar:</strong> 190</li>
+          <li><strong>Ponto de encontro:</strong> Em caso de alarme, desligue o veículo e siga imediatamente para o ponto de encontro sinalizado.</li>
+        </ul>
+      </section>
+
+      <section id="sec-en" class="lang-section">
+        <h2>English — Visitor Driver Instructions</h2>
+        <p class="intro">Welcome to our Distribution Center. To protect you, our team, and the cargo, please follow all rules below while in the yard and dock areas.</p>
+
+        <h3>1. Yard Traffic and Safety</h3>
+        <ul>
+          <li><strong>Speed limit.</strong> Obey the maximum speed limit of <strong>20 km/h (12 mph)</strong> throughout the facility.</li>
+          <li><strong>Mobile phone use.</strong> Do not use mobile phones while driving or walking in maneuvering areas.</li>
+          <li><strong>Pedestrian walkways.</strong> Walk only on marked paths and crosswalks. Always yield to pedestrians and forklifts.</li>
+          <li><strong>Docking procedure.</strong> Once docked, turn off the engine, set the parking brake, place wheel chocks, and hand over the keys at the designated desk.</li>
+          <li><strong>Waiting area.</strong> Wait for loading or unloading only in the driver lounge. Never stand between the truck and the dock or inside forklift lanes.</li>
+        </ul>
+
+        <h3>2. Personal Protective Equipment (PPE)</h3>
+        <ul>
+          <li><strong>PPE required to enter the anteroom.</strong> Wear a thermal cap, thermal jacket, thermal pants, and safety boots.</li>
+          <li><strong>Dress code.</strong> Flip-flops, sandals, shorts, and shirtless entry are not allowed.</li>
+          <li><strong>Additional PPE.</strong> Wear a hard hat, safety glasses, or hearing protection wherever signs require them.</li>
+        </ul>
+
+        <h3>3. Hygiene and Good Practices</h3>
+        <ul>
+          <li><strong>Hand hygiene.</strong> Wash your hands with soap and water (or use hand sanitizer) before entering cargo areas and after using restrooms.</li>
+          <li><strong>Food and drinks.</strong> Eat and drink only in the designated break area. Do not eat inside the trailer or near pallets.</li>
+          <li><strong>Smoking and prohibited items.</strong> Smoking, vaping, alcohol, and illegal substances are strictly prohibited on site.</li>
+          <li><strong>Waste disposal.</strong> Place trash in the proper bins. Do not dump garbage, oil, or wastewater in the yard.</li>
+          <li><strong>Trailer condition.</strong> Keep the trailer clean, dry, odor-free, and free of pests or leaks before inspection. The trailer must arrive at the ideal transport temperature: chilled/refrigerated box truck from <strong>0 °C to +5 °C</strong> (32 °F to 41 °F) and frozen box truck from <strong>0 °C to -15 °C</strong> (32 °F to 5 °F).</li>
+        </ul>
+
+        <h3>4. Emergencies and Contacts</h3>
+        <ul>
+          <li><strong>Gatehouse:</strong> +55 (51) 3376-8392</li>
+          <li><strong>Fire Department:</strong> 193</li>
+          <li><strong>SAMU (Ambulance):</strong> 192</li>
+          <li><strong>Military Police (Brigada Militar):</strong> 190</li>
+          <li><strong>Assembly point:</strong> If an alarm sounds, shut off your vehicle and walk immediately to the marked assembly point.</li>
+        </ul>
+      </section>
+
+      <section id="sec-es" class="lang-section">
+        <h2>Español — Instrucciones para Conductores Visitantes</h2>
+        <p class="intro">Bienvenido a nuestro Centro de Distribución. Para protegerlo a usted, a nuestro equipo y a la carga, cumpla todas las normas siguientes durante su permanencia en el patio y en los muelles.</p>
+
+        <h3>1. Circulación y Seguridad en el Patio</h3>
+        <ul>
+          <li><strong>Límite de velocidad.</strong> Respete el límite máximo de <strong>20 km/h</strong> dentro de las instalaciones.</li>
+          <li><strong>Uso de teléfono móvil.</strong> No use el teléfono móvil mientras conduce o camina por zonas de maniobra.</li>
+          <li><strong>Peatones.</strong> Camine solo por las sendas y pasos señalizados. Ceda siempre el paso a peatones y montacargas.</li>
+          <li><strong>Estacionamiento y muelle.</strong> Al posicionarse en el muelle, apague el motor, active el freno de estacionamiento, coloque las cuñas en las ruedas y entregue la llave en el punto indicado.</li>
+          <li><strong>Área de espera.</strong> Espere la carga o descarga únicamente en la sala de espera para conductores. No permanezca entre el camión y el muelle ni en zonas de montacargas.</li>
+        </ul>
+
+        <h3>2. Equipos de Protección Personal (EPP)</h3>
+        <ul>
+          <li><strong>Uso de EPP para ingresar a la antecámara.</strong> Utilice gorro, chaqueta y pantalón térmicos, además de botas de protección individual.</li>
+          <li><strong>Vestimenta adecuada.</strong> No se permite ingresar con sandalias, pantalones cortos ni sin camisa.</li>
+          <li><strong>EPP adicionales.</strong> Use casco, gafas de seguridad o protección auditiva donde la señalización lo exija.</li>
+        </ul>
+
+        <h3>3. Higiene y Buenas Prácticas</h3>
+        <ul>
+          <li><strong>Higiene de manos.</strong> Lávese las manos con agua y jabón (o use alcohol en gel) antes de acceder a zonas de carga y después de usar los baños.</li>
+          <li><strong>Alimentos y bebidas.</strong> Consuma alimentos y bebidas solo en el comedor o área designada. No coma dentro de la caja ni cerca de los pallets.</li>
+          <li><strong>Tabaco y sustancias prohibidas.</strong> Está prohibido fumar, usar cigarrillos electrónicos o portar alcohol y sustancias ilícitas dentro de la instalación.</li>
+          <li><strong>Manejo de residuos.</strong> Deposite la basura únicamente en los recipientes adecuados. No arroje basura, aceite ni aguas residuales en el patio.</li>
+          <li><strong>Condiciones del vehículo.</strong> Mantenga la caja o carrocería limpia, seca, sin olores fuertes y libre de plagas o filtraciones antes de la inspección. El vehículo debe presentarse con la caja a la temperatura ideal de transporte: vehículo refrigerado (caja) de <strong>0 °C a +5 °C</strong> y vehículo congelado (caja) de <strong>0 °C a -15 °C</strong>.</li>
+        </ul>
+
+        <h3>4. Emergencias y Contactos</h3>
+        <ul>
+          <li><strong>Portería:</strong> +55 (51) 3376-8392</li>
+          <li><strong>Bomberos:</strong> 193</li>
+          <li><strong>SAMU (Ambulancia):</strong> 192</li>
+          <li><strong>Policía Militar (Brigada Militar):</strong> 190</li>
+          <li><strong>Punto de encuentro:</strong> En caso de alarma, apague el vehículo y diríjase de inmediato al punto de encuentro señalizado.</li>
+        </ul>
+      </section>
+
+      <div class="qr-box">
+        <h3>QR Code de Acesso na Portaria / Gatehouse QR Code</h3>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 245" width="245" height="245" role="img" aria-label="QR Code"><rect width="245" height="245" fill="#FFFFFF"/><g fill="#004F84"><rect x="21" y="21" width="7" height="7"/><rect x="28" y="21" width="7" height="7"/><rect x="35" y="21" width="7" height="7"/><rect x="42" y="21" width="7" height="7"/><rect x="49" y="21" width="7" height="7"/><rect x="56" y="21" width="7" height="7"/><rect x="63" y="21" width="7" height="7"/><rect x="84" y="21" width="7" height="7"/><rect x="98" y="21" width="7" height="7"/><rect x="105" y="21" width="7" height="7"/><rect x="119" y="21" width="7" height="7"/><rect x="140" y="21" width="7" height="7"/><rect x="147" y="21" width="7" height="7"/><rect x="154" y="21" width="7" height="7"/><rect x="175" y="21" width="7" height="7"/><rect x="182" y="21" width="7" height="7"/><rect x="189" y="21" width="7" height="7"/><rect x="196" y="21" width="7" height="7"/><rect x="203" y="21" width="7" height="7"/><rect x="210" y="21" width="7" height="7"/><rect x="217" y="21" width="7" height="7"/><rect x="21" y="28" width="7" height="7"/><rect x="63" y="28" width="7" height="7"/><rect x="77" y="28" width="7" height="7"/><rect x="84" y="28" width="7" height="7"/><rect x="112" y="28" width="7" height="7"/><rect x="140" y="28" width="7" height="7"/><rect x="154" y="28" width="7" height="7"/><rect x="175" y="28" width="7" height="7"/><rect x="217" y="28" width="7" height="7"/><rect x="21" y="35" width="7" height="7"/><rect x="35" y="35" width="7" height="7"/><rect x="42" y="35" width="7" height="7"/><rect x="49" y="35" width="7" height="7"/><rect x="63" y="35" width="7" height="7"/><rect x="105" y="35" width="7" height="7"/><rect x="126" y="35" width="7" height="7"/><rect x="175" y="35" width="7" height="7"/><rect x="189" y="35" width="7" height="7"/><rect x="196" y="35" width="7" height="7"/><rect x="203" y="35" width="7" height="7"/><rect x="217" y="35" width="7" height="7"/><rect x="21" y="42" width="7" height="7"/><rect x="35" y="42" width="7" height="7"/><rect x="42" y="42" width="7" height="7"/><rect x="49" y="42" width="7" height="7"/><rect x="63" y="42" width="7" height="7"/><rect x="84" y="42" width="7" height="7"/><rect x="91" y="42" width="7" height="7"/><rect x="98" y="42" width="7" height="7"/><rect x="112" y="42" width="7" height="7"/><rect x="133" y="42" width="7" height="7"/><rect x="147" y="42" width="7" height="7"/><rect x="175" y="42" width="7" height="7"/><rect x="189" y="42" width="7" height="7"/><rect x="196" y="42" width="7" height="7"/><rect x="203" y="42" width="7" height="7"/><rect x="217" y="42" width="7" height="7"/><rect x="21" y="49" width="7" height="7"/><rect x="35" y="49" width="7" height="7"/><rect x="42" y="49" width="7" height="7"/><rect x="49" y="49" width="7" height="7"/><rect x="63" y="49" width="7" height="7"/><rect x="77" y="49" width="7" height="7"/><rect x="84" y="49" width="7" height="7"/><rect x="91" y="49" width="7" height="7"/><rect x="112" y="49" width="7" height="7"/><rect x="133" y="49" width="7" height="7"/><rect x="154" y="49" width="7" height="7"/><rect x="175" y="49" width="7" height="7"/><rect x="189" y="49" width="7" height="7"/><rect x="196" y="49" width="7" height="7"/><rect x="203" y="49" width="7" height="7"/><rect x="217" y="49" width="7" height="7"/><rect x="21" y="56" width="7" height="7"/><rect x="63" y="56" width="7" height="7"/><rect x="91" y="56" width="7" height="7"/><rect x="98" y="56" width="7" height="7"/><rect x="119" y="56" width="7" height="7"/><rect x="126" y="56" width="7" height="7"/><rect x="133" y="56" width="7" height="7"/><rect x="154" y="56" width="7" height="7"/><rect x="161" y="56" width="7" height="7"/><rect x="175" y="56" width="7" height="7"/><rect x="217" y="56" width="7" height="7"/><rect x="21" y="63" width="7" height="7"/><rect x="28" y="63" width="7" height="7"/><rect x="35" y="63" width="7" height="7"/><rect x="42" y="63" width="7" height="7"/><rect x="49" y="63" width="7" height="7"/><rect x="56" y="63" width="7" height="7"/><rect x="63" y="63" width="7" height="7"/><rect x="77" y="63" width="7" height="7"/><rect x="91" y="63" width="7" height="7"/><rect x="105" y="63" width="7" height="7"/><rect x="119" y="63" width="7" height="7"/><rect x="133" y="63" width="7" height="7"/><rect x="147" y="63" width="7" height="7"/><rect x="161" y="63" width="7" height="7"/><rect x="175" y="63" width="7" height="7"/><rect x="182" y="63" width="7" height="7"/><rect x="189" y="63" width="7" height="7"/><rect x="196" y="63" width="7" height="7"/><rect x="203" y="63" width="7" height="7"/><rect x="210" y="63" width="7" height="7"/><rect x="217" y="63" width="7" height="7"/><rect x="91" y="70" width="7" height="7"/><rect x="98" y="70" width="7" height="7"/><rect x="126" y="70" width="7" height="7"/><rect x="140" y="70" width="7" height="7"/><rect x="147" y="70" width="7" height="7"/><rect x="154" y="70" width="7" height="7"/><rect x="21" y="77" width="7" height="7"/><rect x="35" y="77" width="7" height="7"/><rect x="49" y="77" width="7" height="7"/><rect x="63" y="77" width="7" height="7"/><rect x="91" y="77" width="7" height="7"/><rect x="98" y="77" width="7" height="7"/><rect x="133" y="77" width="7" height="7"/><rect x="140" y="77" width="7" height="7"/><rect x="147" y="77" width="7" height="7"/><rect x="161" y="77" width="7" height="7"/><rect x="189" y="77" width="7" height="7"/><rect x="210" y="77" width="7" height="7"/><rect x="21" y="84" width="7" height="7"/><rect x="28" y="84" width="7" height="7"/><rect x="49" y="84" width="7" height="7"/><rect x="56" y="84" width="7" height="7"/><rect x="84" y="84" width="7" height="7"/><rect x="91" y="84" width="7" height="7"/><rect x="105" y="84" width="7" height="7"/><rect x="112" y="84" width="7" height="7"/><rect x="126" y="84" width="7" height="7"/><rect x="133" y="84" width="7" height="7"/><rect x="161" y="84" width="7" height="7"/><rect x="175" y="84" width="7" height="7"/><rect x="196" y="84" width="7" height="7"/><rect x="210" y="84" width="7" height="7"/><rect x="217" y="84" width="7" height="7"/><rect x="28" y="91" width="7" height="7"/><rect x="35" y="91" width="7" height="7"/><rect x="49" y="91" width="7" height="7"/><rect x="56" y="91" width="7" height="7"/><rect x="63" y="91" width="7" height="7"/><rect x="84" y="91" width="7" height="7"/><rect x="91" y="91" width="7" height="7"/><rect x="98" y="91" width="7" height="7"/><rect x="119" y="91" width="7" height="7"/><rect x="126" y="91" width="7" height="7"/><rect x="133" y="91" width="7" height="7"/><rect x="140" y="91" width="7" height="7"/><rect x="161" y="91" width="7" height="7"/><rect x="168" y="91" width="7" height="7"/><rect x="175" y="91" width="7" height="7"/><rect x="182" y="91" width="7" height="7"/><rect x="196" y="91" width="7" height="7"/><rect x="203" y="91" width="7" height="7"/><rect x="210" y="91" width="7" height="7"/><rect x="217" y="91" width="7" height="7"/><rect x="21" y="98" width="7" height="7"/><rect x="28" y="98" width="7" height="7"/><rect x="42" y="98" width="7" height="7"/><rect x="84" y="98" width="7" height="7"/><rect x="98" y="98" width="7" height="7"/><rect x="112" y="98" width="7" height="7"/><rect x="119" y="98" width="7" height="7"/><rect x="133" y="98" width="7" height="7"/><rect x="140" y="98" width="7" height="7"/><rect x="154" y="98" width="7" height="7"/><rect x="161" y="98" width="7" height="7"/><rect x="168" y="98" width="7" height="7"/><rect x="182" y="98" width="7" height="7"/><rect x="196" y="98" width="7" height="7"/><rect x="28" y="105" width="7" height="7"/><rect x="35" y="105" width="7" height="7"/><rect x="42" y="105" width="7" height="7"/><rect x="49" y="105" width="7" height="7"/><rect x="63" y="105" width="7" height="7"/><rect x="119" y="105" width="7" height="7"/><rect x="126" y="105" width="7" height="7"/><rect x="140" y="105" width="7" height="7"/><rect x="168" y="105" width="7" height="7"/><rect x="175" y="105" width="7" height="7"/><rect x="182" y="105" width="7" height="7"/><rect x="21" y="112" width="7" height="7"/><rect x="28" y="112" width="7" height="7"/><rect x="42" y="112" width="7" height="7"/><rect x="49" y="112" width="7" height="7"/><rect x="56" y="112" width="7" height="7"/><rect x="77" y="112" width="7" height="7"/><rect x="91" y="112" width="7" height="7"/><rect x="119" y="112" width="7" height="7"/><rect x="126" y="112" width="7" height="7"/><rect x="161" y="112" width="7" height="7"/><rect x="168" y="112" width="7" height="7"/><rect x="175" y="112" width="7" height="7"/><rect x="203" y="112" width="7" height="7"/><rect x="210" y="112" width="7" height="7"/><rect x="217" y="112" width="7" height="7"/><rect x="28" y="119" width="7" height="7"/><rect x="35" y="119" width="7" height="7"/><rect x="63" y="119" width="7" height="7"/><rect x="70" y="119" width="7" height="7"/><rect x="77" y="119" width="7" height="7"/><rect x="84" y="119" width="7" height="7"/><rect x="112" y="119" width="7" height="7"/><rect x="147" y="119" width="7" height="7"/><rect x="175" y="119" width="7" height="7"/><rect x="182" y="119" width="7" height="7"/><rect x="189" y="119" width="7" height="7"/><rect x="196" y="119" width="7" height="7"/><rect x="203" y="119" width="7" height="7"/><rect x="210" y="119" width="7" height="7"/><rect x="217" y="119" width="7" height="7"/><rect x="21" y="126" width="7" height="7"/><rect x="49" y="126" width="7" height="7"/><rect x="56" y="126" width="7" height="7"/><rect x="98" y="126" width="7" height="7"/><rect x="126" y="126" width="7" height="7"/><rect x="140" y="126" width="7" height="7"/><rect x="182" y="126" width="7" height="7"/><rect x="189" y="126" width="7" height="7"/><rect x="35" y="133" width="7" height="7"/><rect x="49" y="133" width="7" height="7"/><rect x="56" y="133" width="7" height="7"/><rect x="63" y="133" width="7" height="7"/><rect x="91" y="133" width="7" height="7"/><rect x="98" y="133" width="7" height="7"/><rect x="133" y="133" width="7" height="7"/><rect x="140" y="133" width="7" height="7"/><rect x="161" y="133" width="7" height="7"/><rect x="168" y="133" width="7" height="7"/><rect x="175" y="133" width="7" height="7"/><rect x="210" y="133" width="7" height="7"/><rect x="217" y="133" width="7" height="7"/><rect x="56" y="140" width="7" height="7"/><rect x="70" y="140" width="7" height="7"/><rect x="77" y="140" width="7" height="7"/><rect x="84" y="140" width="7" height="7"/><rect x="98" y="140" width="7" height="7"/><rect x="112" y="140" width="7" height="7"/><rect x="126" y="140" width="7" height="7"/><rect x="133" y="140" width="7" height="7"/><rect x="140" y="140" width="7" height="7"/><rect x="147" y="140" width="7" height="7"/><rect x="161" y="140" width="7" height="7"/><rect x="175" y="140" width="7" height="7"/><rect x="203" y="140" width="7" height="7"/><rect x="217" y="140" width="7" height="7"/><rect x="21" y="147" width="7" height="7"/><rect x="42" y="147" width="7" height="7"/><rect x="56" y="147" width="7" height="7"/><rect x="63" y="147" width="7" height="7"/><rect x="77" y="147" width="7" height="7"/><rect x="91" y="147" width="7" height="7"/><rect x="105" y="147" width="7" height="7"/><rect x="119" y="147" width="7" height="7"/><rect x="126" y="147" width="7" height="7"/><rect x="133" y="147" width="7" height="7"/><rect x="175" y="147" width="7" height="7"/><rect x="196" y="147" width="7" height="7"/><rect x="203" y="147" width="7" height="7"/><rect x="210" y="147" width="7" height="7"/><rect x="217" y="147" width="7" height="7"/><rect x="28" y="154" width="7" height="7"/><rect x="35" y="154" width="7" height="7"/><rect x="42" y="154" width="7" height="7"/><rect x="70" y="154" width="7" height="7"/><rect x="84" y="154" width="7" height="7"/><rect x="105" y="154" width="7" height="7"/><rect x="112" y="154" width="7" height="7"/><rect x="119" y="154" width="7" height="7"/><rect x="133" y="154" width="7" height="7"/><rect x="140" y="154" width="7" height="7"/><rect x="154" y="154" width="7" height="7"/><rect x="175" y="154" width="7" height="7"/><rect x="182" y="154" width="7" height="7"/><rect x="217" y="154" width="7" height="7"/><rect x="21" y="161" width="7" height="7"/><rect x="35" y="161" width="7" height="7"/><rect x="42" y="161" width="7" height="7"/><rect x="56" y="161" width="7" height="7"/><rect x="63" y="161" width="7" height="7"/><rect x="70" y="161" width="7" height="7"/><rect x="84" y="161" width="7" height="7"/><rect x="91" y="161" width="7" height="7"/><rect x="105" y="161" width="7" height="7"/><rect x="119" y="161" width="7" height="7"/><rect x="126" y="161" width="7" height="7"/><rect x="140" y="161" width="7" height="7"/><rect x="161" y="161" width="7" height="7"/><rect x="168" y="161" width="7" height="7"/><rect x="175" y="161" width="7" height="7"/><rect x="182" y="161" width="7" height="7"/><rect x="189" y="161" width="7" height="7"/><rect x="210" y="161" width="7" height="7"/><rect x="217" y="161" width="7" height="7"/><rect x="91" y="168" width="7" height="7"/><rect x="105" y="168" width="7" height="7"/><rect x="119" y="168" width="7" height="7"/><rect x="126" y="168" width="7" height="7"/><rect x="154" y="168" width="7" height="7"/><rect x="161" y="168" width="7" height="7"/><rect x="189" y="168" width="7" height="7"/><rect x="203" y="168" width="7" height="7"/><rect x="210" y="168" width="7" height="7"/><rect x="217" y="168" width="7" height="7"/><rect x="21" y="175" width="7" height="7"/><rect x="28" y="175" width="7" height="7"/><rect x="35" y="175" width="7" height="7"/><rect x="42" y="175" width="7" height="7"/><rect x="49" y="175" width="7" height="7"/><rect x="56" y="175" width="7" height="7"/><rect x="63" y="175" width="7" height="7"/><rect x="91" y="175" width="7" height="7"/><rect x="105" y="175" width="7" height="7"/><rect x="112" y="175" width="7" height="7"/><rect x="154" y="175" width="7" height="7"/><rect x="161" y="175" width="7" height="7"/><rect x="175" y="175" width="7" height="7"/><rect x="189" y="175" width="7" height="7"/><rect x="196" y="175" width="7" height="7"/><rect x="210" y="175" width="7" height="7"/><rect x="217" y="175" width="7" height="7"/><rect x="21" y="182" width="7" height="7"/><rect x="63" y="182" width="7" height="7"/><rect x="84" y="182" width="7" height="7"/><rect x="91" y="182" width="7" height="7"/><rect x="126" y="182" width="7" height="7"/><rect x="140" y="182" width="7" height="7"/><rect x="147" y="182" width="7" height="7"/><rect x="161" y="182" width="7" height="7"/><rect x="189" y="182" width="7" height="7"/><rect x="21" y="189" width="7" height="7"/><rect x="35" y="189" width="7" height="7"/><rect x="42" y="189" width="7" height="7"/><rect x="49" y="189" width="7" height="7"/><rect x="63" y="189" width="7" height="7"/><rect x="77" y="189" width="7" height="7"/><rect x="91" y="189" width="7" height="7"/><rect x="98" y="189" width="7" height="7"/><rect x="133" y="189" width="7" height="7"/><rect x="140" y="189" width="7" height="7"/><rect x="161" y="189" width="7" height="7"/><rect x="168" y="189" width="7" height="7"/><rect x="175" y="189" width="7" height="7"/><rect x="182" y="189" width="7" height="7"/><rect x="189" y="189" width="7" height="7"/><rect x="196" y="189" width="7" height="7"/><rect x="210" y="189" width="7" height="7"/><rect x="21" y="196" width="7" height="7"/><rect x="35" y="196" width="7" height="7"/><rect x="42" y="196" width="7" height="7"/><rect x="49" y="196" width="7" height="7"/><rect x="63" y="196" width="7" height="7"/><rect x="91" y="196" width="7" height="7"/><rect x="98" y="196" width="7" height="7"/><rect x="105" y="196" width="7" height="7"/><rect x="126" y="196" width="7" height="7"/><rect x="133" y="196" width="7" height="7"/><rect x="154" y="196" width="7" height="7"/><rect x="168" y="196" width="7" height="7"/><rect x="189" y="196" width="7" height="7"/><rect x="21" y="203" width="7" height="7"/><rect x="35" y="203" width="7" height="7"/><rect x="42" y="203" width="7" height="7"/><rect x="49" y="203" width="7" height="7"/><rect x="63" y="203" width="7" height="7"/><rect x="77" y="203" width="7" height="7"/><rect x="91" y="203" width="7" height="7"/><rect x="98" y="203" width="7" height="7"/><rect x="105" y="203" width="7" height="7"/><rect x="112" y="203" width="7" height="7"/><rect x="126" y="203" width="7" height="7"/><rect x="133" y="203" width="7" height="7"/><rect x="154" y="203" width="7" height="7"/><rect x="182" y="203" width="7" height="7"/><rect x="189" y="203" width="7" height="7"/><rect x="203" y="203" width="7" height="7"/><rect x="217" y="203" width="7" height="7"/><rect x="21" y="210" width="7" height="7"/><rect x="63" y="210" width="7" height="7"/><rect x="112" y="210" width="7" height="7"/><rect x="133" y="210" width="7" height="7"/><rect x="140" y="210" width="7" height="7"/><rect x="154" y="210" width="7" height="7"/><rect x="161" y="210" width="7" height="7"/><rect x="175" y="210" width="7" height="7"/><rect x="189" y="210" width="7" height="7"/><rect x="210" y="210" width="7" height="7"/><rect x="21" y="217" width="7" height="7"/><rect x="28" y="217" width="7" height="7"/><rect x="35" y="217" width="7" height="7"/><rect x="42" y="217" width="7" height="7"/><rect x="49" y="217" width="7" height="7"/><rect x="56" y="217" width="7" height="7"/><rect x="63" y="217" width="7" height="7"/><rect x="77" y="217" width="7" height="7"/><rect x="84" y="217" width="7" height="7"/><rect x="91" y="217" width="7" height="7"/><rect x="119" y="217" width="7" height="7"/><rect x="126" y="217" width="7" height="7"/><rect x="133" y="217" width="7" height="7"/><rect x="147" y="217" width="7" height="7"/><rect x="154" y="217" width="7" height="7"/><rect x="161" y="217" width="7" height="7"/><rect x="168" y="217" width="7" height="7"/><rect x="175" y="217" width="7" height="7"/><rect x="182" y="217" width="7" height="7"/><rect x="210" y="217" width="7" height="7"/><rect x="217" y="217" width="7" height="7"/></g></svg>
+        <p class="qr-caption">Conteúdo codificado: <strong>guia-motoristas-lactalis.html</strong> (ao hospedar na rede ou servidor da unidade, aponte o QR para o endereço final).</p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function showLang(lang, btn) {
+      var buttons = document.querySelectorAll('.lang-btn');
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove('active');
+      }
+      btn.classList.add('active');
+      var sections = ['pt', 'en', 'es'];
+      for (var j = 0; j < sections.length; j++) {
+        var el = document.getElementById('sec-' + sections[j]);
+        if (lang === 'all' || lang === sections[j]) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      }
+    }
+  </script>
+</body>
+</html>
